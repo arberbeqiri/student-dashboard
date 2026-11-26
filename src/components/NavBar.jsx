@@ -6,9 +6,9 @@ function NavBar() {
 
         <nav className="navbar">
             <div>
-                <h2>my github</h2>
+                <h2>my shop</h2>
                 <Link to="/">Home</Link>
-                <Link to="/reposetories" >Reposetories</Link>
+                <Link to="/products" >Products</Link>
             </div>
         </nav>
     )

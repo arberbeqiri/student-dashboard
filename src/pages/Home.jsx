@@ -3,11 +3,11 @@ import { Link } from 'react-router-dom'
 
 function Home() {
     return (
-        <div className="Home">
-            <h1>Welcome to GitHub Explorer</h1>
+        <div className="home">
+            <h1>Welcome to My Shop</h1>
 
-            <p>Explore repositories and view their files.</p>
-            <Link to="/reposetories">explore Repositories</Link>
+            <p>Explore products and view their details.</p>
+            <Link to="/products">explore Products</Link>
         </div>
     )
 }
